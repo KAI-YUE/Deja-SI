@@ -22,7 +22,7 @@ The test labels come from the Stanford Sentiment Treebank, which GLUE's test set
 
 ## How it works
 
-1. [`lexicon.py`](lexicon.py): 2,228 words and 100-odd set phrases with a sentiment, written by hand.
+1. [`lexicon.py`](lexicon.py): 2,228 words and 83 set phrases with a sentiment, written by hand.
 2. [`rules.py`](rules.py): negation ("not funny"), turns ("X, but Y"), concessions ("although X, Y"), unreal praise ("could have been"), and word endings.
 3. [`model.py`](model.py), step 1: three logistic regressions over words, word pairs, letter groups and the rules score any phrase.
 4. [`model.py`](model.py), step 2: one logistic regression weighs the scores of a sentence's clauses.
