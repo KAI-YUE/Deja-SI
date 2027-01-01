@@ -84,6 +84,7 @@ def build(env, which, device):
 
 def train(kinds, seed, which, steps=100_000):
     device = "cuda" if torch.cuda.is_available() else "cpu"
+    torch.zeros(1, device=device)  # take the graphics card before the simulator does, or the driver may refuse
     env = Handover(list(KINDS) if kinds == "mixed" else ["original"])
     env.case = 10 ** 7 * (seed + 1)
     agent, shape, sampler = build(env, which, device)
