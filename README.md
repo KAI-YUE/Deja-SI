@@ -6,9 +6,10 @@ Before deep learning, experts designed the features by hand: SIFT for images, wo
 
 The programs use hand-written rules, counts and shallow classical models. No neural network runs inside them.
 
-| Task | Our program | Neural networks it passes | Neural networks still ahead |
+| Task | Our program | It passes | Still ahead |
 |---|---:|---|---|
 | [Film review sentences (SST-2)](heuristic-sentiment-analysis/SST-2) | 88.5% | BERT-Mini (85.9%) | BERT-Small (89.7%) |
+| [Tweets (TweetEval)](heuristic-sentiment-analysis/TweetEval) | 66.9 average recall | best SVM system of the 2017 contest (64.9) | contest winners, neural (68.1) |
 
 Each version is committed before it is scored on test data, and every look at test data is counted.
 

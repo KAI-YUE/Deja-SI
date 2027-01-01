@@ -1,0 +1,34 @@
+{
+ "lexicon.py": "5f7a179dc9b29f3679b583da8840e0f2dc95884689f57ddfa8fd9390eb972875",
+ "rules.py": "5a34b76b54ee2251b266c68a72b34e2a5872c505e0ced948c7cfa08480dc5709",
+ "knowledge.py": "b0570815f6a7e9d501d40bc7938e14a5d26b48e74e5a18890db1a8af701bf913",
+ "model.py": "5476dc15a0b334e22edbdf58d20d6daec17eaeb4425c2439f2af2018370f4387",
+ "val": {
+  "tweets": 2000,
+  "average_recall": 70.78,
+  "interval_95": [
+   68.6,
+   72.8
+  ],
+  "recall_negative_neutral_positive": [
+   78.2,
+   61.0,
+   73.1
+  ],
+  "accuracy": 68.65
+ },
+ "test": {
+  "tweets": 12284,
+  "average_recall": 66.86,
+  "interval_95": [
+   66.0,
+   67.7
+  ],
+  "recall_negative_neutral_positive": [
+   78.7,
+   56.8,
+   65.1
+  ],
+  "accuracy": 65.48
+ }
+}
