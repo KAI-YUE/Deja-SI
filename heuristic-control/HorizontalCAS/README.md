@@ -47,7 +47,7 @@ What it assumes: both fly 200 ft/s, the other aircraft flies straight, turns are
 
 The guard compiled from Lean and the one in `program.py` gave the same answer on all 50,000 random states tried.
 
-The [2019 paper](https://arxiv.org/abs/1912.07084) verified the networks by a computer search of 227 CPU-hours over true curved paths, with the other aircraft also flying straight. It could not do so for equal speeds. The two models differ, so neither result contains the other.
+The [2019 paper](https://arxiv.org/abs/1912.07084) verified the networks by a computer search of 227 CPU-hours over true curved paths, with the other aircraft also flying straight, and retrained networks for turns up to 0.2° a second off. It could not do so for equal speeds. The two models differ, so neither result contains the other.
 
 ## How it works
 
@@ -68,7 +68,7 @@ python compare_lean.py
 
 - The table was computed again from the public definition. The networks agree with it on 97.6% of its grid points, against 97.9% in the paper.
 - The program and the proof were committed before the final encounters, which were flown once. Development used other random seeds.
-- The encounters are ours. The "seen late" kind was added during development, before the program was written, because the others hardly tell the systems apart.
+- The encounters are ours. The "seen late" kind was added during development, before the program was first scored, because the others hardly tell the systems apart.
 - No earlier small program with such a proof was found, but [decision trees](https://github.com/bullock8/ACAS_Xu_Tree) have been fitted to ACAS Xu networks.
 
 ## Credits
