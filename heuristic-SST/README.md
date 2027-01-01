@@ -1,6 +1,6 @@
-# heuristic-sst2
+# heuristic-SST
 
-Is this film review sentence positive or negative? A small program for GLUE SST-2 with no neural network. An LLM agent wrote the word list and the rules.
+Is this film review sentence positive or negative? A small program for SST-2, the two-class version of the Stanford Sentiment Treebank used in GLUE, with no neural network. An LLM agent wrote the word list and the rules.
 
 ## Results
 
@@ -44,7 +44,7 @@ python crossval.py
 python evaluate.py
 ```
 
-`corpus.py` and `evaluate.py` take about a minute each on 16 cores. Version 1 is the git tag `v1`.
+`corpus.py` and `evaluate.py` take about a minute each on 16 cores. Version 1 is the git tag `heuristic-SST-v1`.
 
 ## Protocol
 
