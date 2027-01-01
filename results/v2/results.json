@@ -1,0 +1,29 @@
+{
+ "lexicon.py": "88aee9467bc379d291a958f3cf430afa68e5ee840a313c3df945e7db71c58ab1",
+ "rules.py": "8f19e68cab0577506d1a43120611dbd2b26ffd91f9a7f4dbb09a1acaf1bf3856",
+ "knowledge.py": "c283228f756204c82f5e481bcf494dba422a7c2ce149bc7ebb2d0000e377493c",
+ "corpus.py": "3668a6602b54d1df76aade497e3e0ac6e438d2013a377bd50814d6991178f801",
+ "model.py": "9af84b488a0aad3ae3463e481f30de1f41e43ee81c50159803f4ffdc1b0d50cc",
+ "glue_validation": {
+  "sentences": 872,
+  "correct": 757,
+  "accuracy": 86.81,
+  "interval_95": [
+   84.6,
+   89.0
+  ],
+  "rules_without_training": 76.95,
+  "always_positive": 50.92
+ },
+ "stanford_test": {
+  "sentences": 1821,
+  "correct": 1611,
+  "accuracy": 88.47,
+  "interval_95": [
+   87.0,
+   89.9
+  ],
+  "rules_without_training": 77.57,
+  "always_positive": 49.92
+ }
+}

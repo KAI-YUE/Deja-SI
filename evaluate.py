@@ -57,5 +57,5 @@ if __name__ == "__main__":
         score, words = model.score(s), np.array([summary(x)[0] for x in s])
         results[name] = report(name, np.array(y), score, words)
         with open(f"results/v2/{name}.tsv", "w", newline="") as f:
-            csv.writer(f, delimiter="\t").writerows([("label", "score")] + [(b, round(float(v), 3)) for b, v in zip(y, score)])
+            csv.writer(f, delimiter="\t").writerows([("label", "score")] + [(b, round(float(v), 6)) for b, v in zip(y, score)])
     json.dump(results, open("results/v2/results.json", "w"), indent=1)
