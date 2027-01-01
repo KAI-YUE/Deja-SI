@@ -14,7 +14,7 @@ if __name__ == "__main__":
             continue
         s, y = zip(*held)
         y = np.array(y)
-        m = Model().fit(train)
+        m = Model().fit(train, jobs=5)
         words = np.array([summary(x)[0] for x in s])
         results.append([100 * ((m.score(s) > 0) == y).mean(), 100 * np.where(words == 0, .5, (words > 0) == y).mean()])
         print(f"fold {i}: {len(y)} sentences, model {results[-1][0]:.2f}, rules without training {results[-1][1]:.2f}, "

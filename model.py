@@ -1,57 +1,63 @@
 """Two shallow steps. Step 1 scores any phrase; step 2 weighs the scores of a sentence's clauses."""
 import os
 import random
+from functools import lru_cache
 
 os.environ.setdefault("OMP_NUM_THREADS", "1")
 os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
 
 import numpy as np
 from joblib import Parallel, delayed
-from scipy.sparse import csr_matrix, hstack
+from scipy.sparse import csr_matrix, diags, hstack
 from sklearn.feature_extraction.text import CountVectorizer
 from sklearn.linear_model import LogisticRegression
 
+import knowledge
 import rules
 
 
-def plain(s):
-    return rules.tokens(s)
-
-
-def with_phrases(s):
-    return rules.tokens(s, phrases=True)
-
-
-def with_tags(s):
+def words(s):
     return rules.tokens(s, sentiment_tags=True)
 
 
-# (word features, letter groups too?, C, how much more long phrases count)
-SCORERS = [(plain, False, 1, 0), (with_phrases, True, .1, 0), (with_tags, True, .3, .5)]
+@lru_cache(None)
+def numbers(s):
+    return np.array(rules.summary(s), np.float32), np.array(knowledge.summary(s), np.float32)
+
+
+# (C, weight of the corpus numbers)
+SCORERS = [(.03, .5), (.01, 1)]
 
 
 class Scorer:
-    """Logistic regression over words, word pairs and the hand-written rules."""
+    """Logistic regression over words, word pairs, letter groups, the rules and the corpus numbers.
 
-    def __init__(self, words, use_letters, C, length_power):
-        self.words, self.use_letters, self.C, self.power = words, use_letters, C, length_power
+    Each word column is scaled by how unevenly it falls between the two classes (Wang and Manning 2012).
+    """
 
-    def features(self, texts, fit=False):
+    def __init__(self, C, corpus_weight):
+        self.C, self.corpus_weight = C, corpus_weight
+
+    def features(self, texts, y=None):
         parts = []
-        for i, f in enumerate([self.words] + [rules.letters] * self.use_letters):
-            if fit:
+        for i, (f, size) in enumerate(((words, 1), (rules.letters, .35))):
+            if y is not None:
                 self.vec.append(CountVectorizer(analyzer=f, binary=True, min_df=2, dtype=np.float64).fit(texts))
-            parts.append(self.vec[i].transform(texts) * (.35 if i else 1))
-        r = np.array([rules.summary(s) for s in texts], float)
-        if fit:
-            self.scale = r.std(0) + 1e-9
-        return hstack(parts + [csr_matrix(r / self.scale)]).tocsr()
+            X = self.vec[i].transform(texts)
+            if y is not None:
+                good, bad = (1 + np.asarray(X[y == c].sum(0)).ravel() for c in (1, 0))
+                self.tilt.append(size * np.log(good / good.sum() / (bad / bad.sum())))
+            parts.append(X @ diags(self.tilt[i]))
+        pair = [numbers(s) for s in texts]
+        N = [np.array([p[k] for p in pair], float) for k in (0, 1)]
+        if y is not None:
+            self.scale = [x.std(0) + 1e-9 for x in N]
+        parts += [csr_matrix(x / d * w) for x, d, w in zip(N, self.scale, (.5, self.corpus_weight))]
+        return hstack(parts).tocsr()
 
     def fit(self, texts, y):
-        self.vec = []
-        w = np.array([min(len(s.split()), 20) for s in texts], float) ** self.power
-        self.lr = LogisticRegression(C=self.C, max_iter=120, tol=2e-3)
-        self.lr.fit(self.features(texts, fit=True), y, sample_weight=w / w.mean())
+        self.vec, self.tilt = [], []
+        self.lr = LogisticRegression(C=self.C, max_iter=80, tol=2e-3).fit(self.features(texts, y), y)
         return self
 
     def __call__(self, texts):
@@ -73,7 +79,7 @@ def clause_view(sentences, scorers):
             t = np.tanh(q / 2)
             row += [v[at[s]], q[0], q[-1], q.max(), q.min(), t.mean(), (t * size).sum() / size.sum(),
                     (t > 0).mean(), q[np.argmax(size)]] + [v[at[x]] for x in spans]
-        rows.append(row + rules.summary(s))
+        rows.append(np.concatenate([row, *numbers(s)]))
     return np.array(rows, float)
 
 
