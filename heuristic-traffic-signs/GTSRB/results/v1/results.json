@@ -1,0 +1,98 @@
+{
+ "normal/program": {
+  "correct": 12538,
+  "accuracy": 99.27
+ },
+ "normal/program_one_look": {
+  "correct": 12529,
+  "accuracy": 99.2
+ },
+ "normal/network": {
+  "correct": 12585,
+  "accuracy": 99.64
+ },
+ "normal/network_looking_again": {
+  "correct": 12562,
+  "accuracy": 99.46
+ },
+ "dark/program": {
+  "correct": 10903,
+  "accuracy": 86.33
+ },
+ "dark/program_one_look": {
+  "correct": 10844,
+  "accuracy": 85.86
+ },
+ "dark/network": {
+  "correct": 11331,
+  "accuracy": 89.71
+ },
+ "dark/network_looking_again": {
+  "correct": 11647,
+  "accuracy": 92.22
+ },
+ "fog/program": {
+  "correct": 11333,
+  "accuracy": 89.73
+ },
+ "fog/program_one_look": {
+  "correct": 11272,
+  "accuracy": 89.25
+ },
+ "fog/network": {
+  "correct": 11888,
+  "accuracy": 94.13
+ },
+ "fog/network_looking_again": {
+  "correct": 12099,
+  "accuracy": 95.8
+ },
+ "blur/program": {
+  "correct": 11466,
+  "accuracy": 90.78
+ },
+ "blur/program_one_look": {
+  "correct": 11464,
+  "accuracy": 90.77
+ },
+ "blur/network": {
+  "correct": 11378,
+  "accuracy": 90.09
+ },
+ "blur/network_looking_again": {
+  "correct": 11289,
+  "accuracy": 89.38
+ },
+ "cover/program": {
+  "correct": 9339,
+  "accuracy": 73.94
+ },
+ "cover/program_one_look": {
+  "correct": 9380,
+  "accuracy": 74.27
+ },
+ "cover/network": {
+  "correct": 9758,
+  "accuracy": 77.26
+ },
+ "cover/network_looking_again": {
+  "correct": 9518,
+  "accuracy": 75.36
+ },
+ "tilt/program": {
+  "correct": 12020,
+  "accuracy": 95.17
+ },
+ "tilt/program_one_look": {
+  "correct": 9929,
+  "accuracy": 78.61
+ },
+ "tilt/network": {
+  "correct": 11872,
+  "accuracy": 94.0
+ },
+ "tilt/network_looking_again": {
+  "correct": 12461,
+  "accuracy": 98.66
+ }
+}
