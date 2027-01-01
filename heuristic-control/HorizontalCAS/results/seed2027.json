@@ -1,0 +1,294 @@
+{
+ "seed": 2027,
+ "encounters_each": 10000,
+ "results": {
+  "head for a hit/straight/table": {
+   "hits": 0,
+   "hits_with_way_out": 0,
+   "way_out": 10000,
+   "alert_seconds": 39.9,
+   "penalty": 0.0812,
+   "median_nearest": 5963
+  },
+  "head for a hit/straight/networks": {
+   "hits": 1,
+   "hits_with_way_out": 1,
+   "way_out": 10000,
+   "alert_seconds": 38.9,
+   "penalty": 0.0818,
+   "median_nearest": 6006
+  },
+  "head for a hit/straight/networks with guard": {
+   "hits": 0,
+   "hits_with_way_out": 0,
+   "way_out": 10000,
+   "alert_seconds": 38.9,
+   "penalty": 0.0821,
+   "median_nearest": 6006
+  },
+  "head for a hit/straight/program": {
+   "hits": 0,
+   "hits_with_way_out": 0,
+   "way_out": 10000,
+   "alert_seconds": 20.0,
+   "penalty": 0.0721,
+   "median_nearest": 5064
+  },
+  "head for a hit/random/table": {
+   "hits": 0,
+   "hits_with_way_out": 0,
+   "way_out": 10000,
+   "alert_seconds": 39.4,
+   "penalty": 0.0854,
+   "median_nearest": 6029
+  },
+  "head for a hit/random/networks": {
+   "hits": 0,
+   "hits_with_way_out": 0,
+   "way_out": 10000,
+   "alert_seconds": 38.5,
+   "penalty": 0.0862,
+   "median_nearest": 6003
+  },
+  "head for a hit/random/networks with guard": {
+   "hits": 0,
+   "hits_with_way_out": 0,
+   "way_out": 10000,
+   "alert_seconds": 38.5,
+   "penalty": 0.0862,
+   "median_nearest": 6003
+  },
+  "head for a hit/random/program": {
+   "hits": 0,
+   "hits_with_way_out": 0,
+   "way_out": 10000,
+   "alert_seconds": 21.0,
+   "penalty": 0.0792,
+   "median_nearest": 4995
+  },
+  "head for a hit/turning/table": {
+   "hits": 39,
+   "hits_with_way_out": 39,
+   "way_out": 10000,
+   "alert_seconds": 32.8,
+   "penalty": 0.1861,
+   "median_nearest": 6448
+  },
+  "head for a hit/turning/networks": {
+   "hits": 18,
+   "hits_with_way_out": 18,
+   "way_out": 10000,
+   "alert_seconds": 32.5,
+   "penalty": 0.1644,
+   "median_nearest": 6336
+  },
+  "head for a hit/turning/networks with guard": {
+   "hits": 16,
+   "hits_with_way_out": 16,
+   "way_out": 10000,
+   "alert_seconds": 32.5,
+   "penalty": 0.1641,
+   "median_nearest": 6336
+  },
+  "head for a hit/turning/program": {
+   "hits": 8,
+   "hits_with_way_out": 8,
+   "way_out": 10000,
+   "alert_seconds": 21.7,
+   "penalty": 0.1908,
+   "median_nearest": 5253
+  },
+  "seen late/straight/table": {
+   "hits": 1957,
+   "hits_with_way_out": 1360,
+   "way_out": 9403,
+   "alert_seconds": 25.4,
+   "penalty": 2.9285,
+   "median_nearest": 879
+  },
+  "seen late/straight/networks": {
+   "hits": 1952,
+   "hits_with_way_out": 1355,
+   "way_out": 9403,
+   "alert_seconds": 24.9,
+   "penalty": 2.9576,
+   "median_nearest": 887
+  },
+  "seen late/straight/networks with guard": {
+   "hits": 597,
+   "hits_with_way_out": 0,
+   "way_out": 9403,
+   "alert_seconds": 26.1,
+   "penalty": 3.598,
+   "median_nearest": 887
+  },
+  "seen late/straight/program": {
+   "hits": 597,
+   "hits_with_way_out": 0,
+   "way_out": 9403,
+   "alert_seconds": 17.9,
+   "penalty": 3.418,
+   "median_nearest": 964
+  },
+  "seen late/random/table": {
+   "hits": 2059,
+   "hits_with_way_out": 1524,
+   "way_out": 9403,
+   "alert_seconds": 25.4,
+   "penalty": 2.9553,
+   "median_nearest": 870
+  },
+  "seen late/random/networks": {
+   "hits": 2041,
+   "hits_with_way_out": 1505,
+   "way_out": 9403,
+   "alert_seconds": 24.8,
+   "penalty": 2.9843,
+   "median_nearest": 877
+  },
+  "seen late/random/networks with guard": {
+   "hits": 1917,
+   "hits_with_way_out": 1381,
+   "way_out": 9403,
+   "alert_seconds": 25.0,
+   "penalty": 3.1833,
+   "median_nearest": 877
+  },
+  "seen late/random/program": {
+   "hits": 1260,
+   "hits_with_way_out": 736,
+   "way_out": 9403,
+   "alert_seconds": 16.9,
+   "penalty": 3.1577,
+   "median_nearest": 956
+  },
+  "seen late/turning/table": {
+   "hits": 2890,
+   "hits_with_way_out": 2466,
+   "way_out": 9403,
+   "alert_seconds": 25.1,
+   "penalty": 3.1776,
+   "median_nearest": 805
+  },
+  "seen late/turning/networks": {
+   "hits": 2684,
+   "hits_with_way_out": 2263,
+   "way_out": 9403,
+   "alert_seconds": 24.2,
+   "penalty": 3.0957,
+   "median_nearest": 838
+  },
+  "seen late/turning/networks with guard": {
+   "hits": 2347,
+   "hits_with_way_out": 1926,
+   "way_out": 9403,
+   "alert_seconds": 24.3,
+   "penalty": 3.2251,
+   "median_nearest": 845
+  },
+  "seen late/turning/program": {
+   "hits": 2009,
+   "hits_with_way_out": 1606,
+   "way_out": 9403,
+   "alert_seconds": 17.2,
+   "penalty": 3.3315,
+   "median_nearest": 910
+  },
+  "pass by/straight/table": {
+   "hits": 0,
+   "hits_with_way_out": 0,
+   "way_out": 10000,
+   "alert_seconds": 24.0,
+   "penalty": 0.0079,
+   "median_nearest": 7890
+  },
+  "pass by/straight/networks": {
+   "hits": 0,
+   "hits_with_way_out": 0,
+   "way_out": 10000,
+   "alert_seconds": 23.3,
+   "penalty": 0.0078,
+   "median_nearest": 7904
+  },
+  "pass by/straight/networks with guard": {
+   "hits": 0,
+   "hits_with_way_out": 0,
+   "way_out": 10000,
+   "alert_seconds": 23.3,
+   "penalty": 0.0078,
+   "median_nearest": 7904
+  },
+  "pass by/straight/program": {
+   "hits": 0,
+   "hits_with_way_out": 0,
+   "way_out": 10000,
+   "alert_seconds": 4.6,
+   "penalty": 0.0056,
+   "median_nearest": 6227
+  },
+  "pass by/random/table": {
+   "hits": 0,
+   "hits_with_way_out": 0,
+   "way_out": 10000,
+   "alert_seconds": 23.9,
+   "penalty": 0.0078,
+   "median_nearest": 7923
+  },
+  "pass by/random/networks": {
+   "hits": 0,
+   "hits_with_way_out": 0,
+   "way_out": 10000,
+   "alert_seconds": 23.0,
+   "penalty": 0.0079,
+   "median_nearest": 7905
+  },
+  "pass by/random/networks with guard": {
+   "hits": 0,
+   "hits_with_way_out": 0,
+   "way_out": 10000,
+   "alert_seconds": 23.0,
+   "penalty": 0.0079,
+   "median_nearest": 7905
+  },
+  "pass by/random/program": {
+   "hits": 0,
+   "hits_with_way_out": 0,
+   "way_out": 10000,
+   "alert_seconds": 5.3,
+   "penalty": 0.0066,
+   "median_nearest": 6180
+  },
+  "pass by/turning/table": {
+   "hits": 0,
+   "hits_with_way_out": 0,
+   "way_out": 10000,
+   "alert_seconds": 23.2,
+   "penalty": 0.0085,
+   "median_nearest": 7953
+  },
+  "pass by/turning/networks": {
+   "hits": 0,
+   "hits_with_way_out": 0,
+   "way_out": 10000,
+   "alert_seconds": 23.2,
+   "penalty": 0.0088,
+   "median_nearest": 7910
+  },
+  "pass by/turning/networks with guard": {
+   "hits": 0,
+   "hits_with_way_out": 0,
+   "way_out": 10000,
+   "alert_seconds": 23.2,
+   "penalty": 0.0088,
+   "median_nearest": 7910
+  },
+  "pass by/turning/program": {
+   "hits": 0,
+   "hits_with_way_out": 0,
+   "way_out": 10000,
+   "alert_seconds": 9.6,
+   "penalty": 0.0139,
+   "median_nearest": 6601
+  }
+ }
+}
