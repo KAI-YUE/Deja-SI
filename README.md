@@ -12,4 +12,4 @@ The programs use hand-written rules, counts and shallow classical models. No neu
 
 Each version is committed before it is scored on test data, and every look at test data is counted.
 
-The idea follows [RSI-heuristic-learning](https://github.com/lidangzzz/RSI-heuristic-learning) and [beating-neural-nets](https://github.com/Trinkle23897/beating-neural-nets).
+Inspired by [beating-neural-nets](https://github.com/Trinkle23897/beating-neural-nets).
