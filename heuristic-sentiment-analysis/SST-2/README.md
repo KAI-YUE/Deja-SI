@@ -63,7 +63,23 @@ Scores in `results/v2` are rounded to three decimals, so one correct validation 
 
 ## Tried without gain
 
-On cross-validation: word vectors with kernels, nearest sentences, word pairs with gaps, boosted trees, and self-teaching on review sentences.
+All on cross-validation only. The code for these trials is not in the repository.
+
+**Before version 2:** word vectors with kernels, nearest sentences, word pairs with gaps, boosted trees, and self-teaching on review sentences.
+
+**Richer features (after version 2):** word classes, three-word phrases, word weights learned from single review sentences, and 52 hand-written sentence patterns. With a blended second step they reach 87.5, against 87.2 for version 2. That is within noise, so test was not scored again.
+
+**An LLM as labeller (after version 2):** Claude read 2,000 IMDB sentences without seeing the review scores and labelled the 1,200 with a clear sentiment. Added to the full training data they change nothing: 87.1 without them, 86.8 to 87.2 with them, depending on their weight.
+
+The labels are not the problem. With little training data they help about as much as SST-2's own:
+
+| Starting sentences | Accuracy | + 1,200 Claude labels | + 1,200 SST-2 labels |
+|---:|---:|---:|---:|
+| 400 | 84.7 | +0.69 ± 0.15 | +0.81 ± 0.11 |
+| 1,200 | 85.4 | +0.34 ± 0.11 | +0.29 ± 0.09 |
+| 3,000 | 85.9 | +0.04 ± 0.07 | +0.11 ± 0.04 |
+
+The ± is the standard error over 15 runs (5 folds, 3 draws), which share test sentences. Both kinds of label stop helping at about the same point, which suggests the limit is what word and phrase counts can express, not the number of labels.
 
 ## Credits
 
