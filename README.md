@@ -12,6 +12,7 @@ The programs use hand-written rules, counts and shallow classical models. No neu
 | [Tweets (TweetEval)](heuristic-sentiment-analysis/TweetEval) | 66.9 average recall | best SVM system of the 2017 contest (64.9) | contest winners, neural (68.1) |
 | [Traffic signs (GTSRB)](heuristic-computer-vision/GTSRB) | 99.27% | multi-scale CNN (98.31%), average person (98.84%) | contest winner, CNNs (99.46%), our own CNNs (99.64%) |
 | [Aircraft collision avoidance (HorizontalCAS)](heuristic-control/HorizontalCAS) | 1,260 hits in 10,000 late encounters, with a safety proof | 40 neural networks (2,041), their table (2,059) | the networks, on time spent nearby |
+| [Surgical needle handover, simulated (SurRoL)](heuristic-control/NeedleRegrasp) | 100% | DEX, a neural network (78.5%), and the simulator's own script (96%) | none we tested |
 
 Each version is committed before it is scored on test data, and every look at test data is counted.
 

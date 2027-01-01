@@ -1,0 +1,94 @@
+{
+ "seed": 2028,
+ "count": 200,
+ "success": {
+  "script": {
+   "original": 192,
+   "slip 20": 0,
+   "slip 40": 0,
+   "sight": 192,
+   "late": 67,
+   "all three": 0
+  },
+  "program": {
+   "original": 200,
+   "slip 20": 186,
+   "slip 40": 178,
+   "sight": 199,
+   "late": 200,
+   "all three": 174
+  },
+  "dex_mixed_0": {
+   "original": 34,
+   "slip 20": 27,
+   "slip 40": 23,
+   "sight": 28,
+   "late": 5,
+   "all three": 6
+  },
+  "dex_mixed_1": {
+   "original": 87,
+   "slip 20": 60,
+   "slip 40": 33,
+   "sight": 79,
+   "late": 11,
+   "all three": 14
+  },
+  "dex_mixed_2": {
+   "original": 12,
+   "slip 20": 10,
+   "slip 40": 5,
+   "sight": 8,
+   "late": 46,
+   "all three": 15
+  },
+  "dex_original_0": {
+   "original": 169,
+   "slip 20": 134,
+   "slip 40": 89,
+   "sight": 146,
+   "late": 8,
+   "all three": 22
+  },
+  "dex_original_1": {
+   "original": 142,
+   "slip 20": 112,
+   "slip 40": 67,
+   "sight": 137,
+   "late": 8,
+   "all three": 12
+  },
+  "dex_original_2": {
+   "original": 160,
+   "slip 20": 125,
+   "slip 40": 75,
+   "sight": 127,
+   "late": 0,
+   "all three": 5
+  },
+  "memory_mixed_0": {
+   "original": 81,
+   "slip 20": 49,
+   "slip 40": 10,
+   "sight": 52,
+   "late": 64,
+   "all three": 12
+  },
+  "memory_mixed_1": {
+   "original": 5,
+   "slip 20": 7,
+   "slip 40": 3,
+   "sight": 6,
+   "late": 4,
+   "all three": 8
+  },
+  "memory_mixed_2": {
+   "original": 9,
+   "slip 20": 8,
+   "slip 40": 5,
+   "sight": 11,
+   "late": 15,
+   "all three": 9
+  }
+ }
+}
