@@ -18,7 +18,7 @@ MAPS = ["ingolstadt1", "ingolstadt7", "ingolstadt21", "cologne1", "cologne3", "c
 
 class World:
     def __init__(self, name, agent="MAXWAVE", state="wave"):
-        """`flow:0` is the traffic of the original paper. RESCO's present default alters it."""
+        """`flow:0` is the traffic of the original paper. RESCO's present default changes where cars enter."""
         self.folder, self.seed = tempfile.mkdtemp(prefix="resco"), 0
         arguments, sys.argv = sys.argv, ["main.py", "@" + name, "@" + agent, "log_dir:" + self.folder, "flow:0"]
         os.chdir(RESCO)
