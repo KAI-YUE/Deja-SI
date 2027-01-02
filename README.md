@@ -11,6 +11,7 @@ The programs use hand-written rules, counts and shallow classical models. No neu
 | [Film review sentences (SST-2)](heuristic-sentiment-analysis/SST-2) | 88.5% | BERT-Mini (85.9%) | BERT-Small (89.7%) |
 | [Tweets (TweetEval)](heuristic-sentiment-analysis/TweetEval) | 66.9 average recall | best SVM system of the 2017 contest (64.9) | contest winners, neural (68.1) |
 | [Traffic signs (GTSRB)](heuristic-computer-vision/GTSRB) | 99.27% | multi-scale CNN (98.31%), average person (98.84%) | contest winner, CNNs (99.46%), our own CNNs (99.64%) |
+| [Heart traces, ECG (PTB-XL)](heuristic-signal-processing/PTB-XL) | 0.946 mean AUC over 71 findings | the benchmark's best networks (0.925), two networks trained here (0.918, 0.922); level with S4 (0.942) | none we found |
 | [Aircraft collision avoidance (HorizontalCAS)](heuristic-control/HorizontalCAS) | 1,260 hits in 10,000 late encounters, with a safety proof | 40 neural networks (2,041), their table (2,059) | the networks, on time spent nearby |
 | [Surgical needle handover, simulated (SurRoL)](heuristic-control/NeedleRegrasp) | 100% | DEX, a neural network (78.5%), and the simulator's own script (96%) | none we tested |
 | [Robot arm, simulated (Fetch)](heuristic-control/Fetch) | -26.76 on sliding a puck (0 is perfect) | TQC, a neural network (-29.21); ties on two other tasks | TQC on pushing (-8.80 against -9.34) |
