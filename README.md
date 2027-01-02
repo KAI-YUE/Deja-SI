@@ -13,6 +13,7 @@ The programs use hand-written rules, counts and shallow classical models. No neu
 | [Traffic signs (GTSRB)](heuristic-computer-vision/GTSRB) | 99.27% | multi-scale CNN (98.31%), average person (98.84%) | contest winner, CNNs (99.46%), our own CNNs (99.64%) |
 | [Aircraft collision avoidance (HorizontalCAS)](heuristic-control/HorizontalCAS) | 1,260 hits in 10,000 late encounters, with a safety proof | 40 neural networks (2,041), their table (2,059) | the networks, on time spent nearby |
 | [Surgical needle handover, simulated (SurRoL)](heuristic-control/NeedleRegrasp) | 100% | DEX, a neural network (78.5%), and the simulator's own script (96%) | none we tested |
+| [Robot arm, simulated (Fetch)](heuristic-control/Fetch) | -26.76 on sliding a puck (0 is perfect) | TQC, a neural network (-29.21); ties on two other tasks | TQC on pushing (-8.80 against -9.34) |
 
 Each version is committed before it is scored on test data, and every look at test data is counted.
 
