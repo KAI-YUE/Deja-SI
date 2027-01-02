@@ -1,0 +1,7 @@
+eclipse-sumo==1.29.0.1
+libsumo==1.29.0.1
+traci==1.29.0
+sumolib==1.29.0
+numpy==1.26.4
+torch==2.16.0
+pfrl==0.4.0
