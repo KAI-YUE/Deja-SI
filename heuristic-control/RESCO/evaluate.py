@@ -49,7 +49,9 @@ if __name__ == "__main__":
     seeds, players = list(SEEDS[sys.argv[1]]), sys.argv[2:] or PLAYERS
     half = len(seeds) // 2
     parts = [",".join(map(str, seeds[:half])), ",".join(map(str, seeds[half:]))]
-    jobs = [(m, p, part) for m in maps for p in players for part in parts]
+    # the biggest map takes hours to train on, so only the first three runs are used there
+    skip = {("ingolstadt21", "idqn3"), ("ingolstadt21", "idqn4")}
+    jobs = [(m, p, part) for m in maps for p in players for part in parts if (m, p) not in skip]
     with ThreadPoolExecutor(AT_ONCE) as pool:
         answers = list(pool.map(ask, jobs))
     result = {m: {} for m in maps}
